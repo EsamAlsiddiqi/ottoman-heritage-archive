@@ -1,0 +1,482 @@
+{
+  "project": {
+    "name": "الأرشيف العثماني التركي",
+    "tagline": "خدمات بحثية مستقلة في الوثائق والسجلات التاريخية العثمانية",
+    "taglineShort": "خدمات بحثية مستقلة",
+    "founder": "الدكتور عصام الصديقي",
+    "founderEn": "Dr. Esam Al Siddiqi",
+    "founderTitle": "باحث متخصص في الأرشيف العثماني والوثائق التاريخية",
+    "slogan": "تاريخ أجدادكم إرث يستحق التوثيق",
+    "sloganSecondary": "نربط حاضر الأجيال بجذور الماضي"
+  },
+  "contact": {
+    "whatsapp": "+964 774 481 8777",
+    "whatsappMessage": "مرحباً دكتور عصام، أرغب في الاستفسار عن خدمات البحث في الأرشيف العثماني.",
+    "whatsappEnabled": true,
+    "phone": "+964 774 481 8777",
+    "phoneEnabled": false,
+    "telegramUsername": "D_ISAM",
+    "telegramPhone": "+964 774 481 8777",
+    "telegramBusinessLink": "",
+    "telegramEnabled": true,
+    "email": "",
+    "workingHours": ""
+  },
+  "offices": [
+    {
+      "id": "istanbul",
+      "type": "office",
+      "label": "المكتب الخاص",
+      "city": "إسطنبول",
+      "country": "الجمهورية التركية",
+      "manager": "السيدة أماني",
+      "phone": "+90 535 733 67 83",
+      "whatsapp": "+90 535 733 67 83",
+      "telegram": "",
+      "hours": "",
+      "mapUrl": "",
+      "visible": true,
+      "area": "منطقة أفجلار",
+      "greeting": "السيدة أماني"
+    },
+    {
+      "id": "baghdad",
+      "type": "agent",
+      "label": "وكيل",
+      "city": "بغداد",
+      "country": "جمهورية العراق",
+      "manager": "أبو محمد العگيدي",
+      "phone": "+964 776 365 2746",
+      "whatsapp": "+964 776 365 2746",
+      "telegram": "",
+      "hours": "",
+      "mapUrl": "",
+      "visible": true,
+      "greeting": "أبو محمد"
+    },
+    {
+      "id": "maysan",
+      "type": "agent",
+      "label": "وكيل",
+      "city": "ميسان",
+      "country": "جمهورية العراق",
+      "manager": "أحمد المصبح",
+      "phone": "+964 771 089 9380",
+      "whatsapp": "+964 771 089 9380",
+      "telegram": "",
+      "hours": "",
+      "mapUrl": "",
+      "visible": true,
+      "greeting": "أستاذ أحمد"
+    }
+  ],
+  "prices": {
+    "published": true,
+    "currency": "دولار أمريكي",
+    "search": 150,
+    "translation": 500
+  },
+  "stats": {
+    "published": true,
+    "years": 10,
+    "research": 11000,
+    "documents": 4700
+  },
+  "motion": {
+    "intro": true,
+    "parallax": true,
+    "dust": true,
+    "tilt": true,
+    "cursorLight": true
+  },
+  "theme": {
+    "default": "dark",
+    "colors": {
+      "emerald": "#0B3D2E",
+      "emeraldDeep": "#041C16",
+      "emeraldLuminous": "#176B53",
+      "gold": "#D4AF37",
+      "bronze": "#B88A44",
+      "ivory": "#F8F3E6",
+      "midnight": "#020D09"
+    }
+  },
+  "language": {
+    "default": "ar",
+    "active": [
+      "ar"
+    ],
+    "planned": [
+      "tr",
+      "en"
+    ]
+  },
+  "sections": {
+    "trust": true,
+    "services": true,
+    "about": true,
+    "stats": true,
+    "tree": true,
+    "workflow": true,
+    "pricing": true,
+    "gallery": true,
+    "offices": true,
+    "faq": true,
+    "cta": true
+  },
+  "gallery": [
+    {
+      "id": "deed-01",
+      "type": "deed",
+      "title": "سند طابو أراضٍ عثماني",
+      "period": "",
+      "description": "سند أملاك عثماني يتضمن بيانات العقار وموقعه ونوعه ومساحته وحدوده، مع الأختام الرسمية. حُجبت أسماء الأشخاص.",
+      "image": "assets/docs/deed-01-thumb.webp",
+      "full": "assets/docs/deed-01.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "deed-02",
+      "type": "deed",
+      "title": "سند خاقاني — لواء الحلة",
+      "period": "",
+      "description": "سند أملاك عثماني يتضمن بيانات العقار وموقعه ونوعه ومساحته وحدوده، مع الأختام الرسمية. حُجبت أسماء الأشخاص.",
+      "image": "assets/docs/deed-02-thumb.webp",
+      "full": "assets/docs/deed-02.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "deed-03",
+      "type": "deed",
+      "title": "سند خاقاني — لواء البصرة",
+      "period": "",
+      "description": "سند أملاك عثماني يتضمن بيانات العقار وموقعه ونوعه ومساحته وحدوده، مع الأختام الرسمية. حُجبت أسماء الأشخاص.",
+      "image": "assets/docs/deed-03-thumb.webp",
+      "full": "assets/docs/deed-03.webp",
+      "illustrative": false,
+      "featured": true
+    },
+    {
+      "id": "deed-04",
+      "type": "deed",
+      "title": "سند خاقاني — لواء المنتفق",
+      "period": "",
+      "description": "سند أملاك عثماني يتضمن بيانات العقار وموقعه ونوعه ومساحته وحدوده، مع الأختام الرسمية. حُجبت أسماء الأشخاص.",
+      "image": "assets/docs/deed-04-thumb.webp",
+      "full": "assets/docs/deed-04.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "deed-05",
+      "type": "deed",
+      "title": "سند خاقاني",
+      "period": "",
+      "description": "سند أملاك عثماني يتضمن بيانات العقار وموقعه ونوعه ومساحته وحدوده، مع الأختام الرسمية. حُجبت أسماء الأشخاص.",
+      "image": "assets/docs/deed-05-thumb.webp",
+      "full": "assets/docs/deed-05.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "deed-06",
+      "type": "deed",
+      "title": "سند خاقاني — لواء بغداد",
+      "period": "",
+      "description": "سند أملاك عثماني يتضمن بيانات العقار وموقعه ونوعه ومساحته وحدوده، مع الأختام الرسمية. حُجبت أسماء الأشخاص.",
+      "image": "assets/docs/deed-06-thumb.webp",
+      "full": "assets/docs/deed-06.webp",
+      "illustrative": false,
+      "featured": true
+    },
+    {
+      "id": "deed-07",
+      "type": "deed",
+      "title": "سند خاقاني — كربلاء",
+      "period": "",
+      "description": "سند أملاك عثماني يتضمن بيانات العقار وموقعه ونوعه ومساحته وحدوده، مع الأختام الرسمية. حُجبت أسماء الأشخاص.",
+      "image": "assets/docs/deed-07-thumb.webp",
+      "full": "assets/docs/deed-07.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "gen-01",
+      "type": "genealogy",
+      "title": "مشجرة نسب — قبيلة عتاب التغلبية",
+      "period": "",
+      "description": "مشجرة نسب مصدّقة بتواقيع وأختام الشيوخ والسادة. حُجبت أسماء الشهود وأختامهم.",
+      "image": "assets/docs/gen-01-thumb.webp",
+      "full": "assets/docs/gen-01.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "gen-02",
+      "type": "genealogy",
+      "title": "مشجرة نسب — سادة أشراف",
+      "period": "",
+      "description": "مشجرة نسب مصدّقة بتواقيع وأختام الشيوخ والسادة. حُجبت أسماء الشهود وأختامهم.",
+      "image": "assets/docs/gen-02-thumb.webp",
+      "full": "assets/docs/gen-02.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "gen-03",
+      "type": "genealogy",
+      "title": "مشجرة نسب — سادة في بغداد",
+      "period": "",
+      "description": "مشجرة نسب مصدّقة بتواقيع وأختام الشيوخ والسادة. حُجبت أسماء الشهود وأختامهم.",
+      "image": "assets/docs/gen-03-thumb.webp",
+      "full": "assets/docs/gen-03.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "gen-04",
+      "type": "genealogy",
+      "title": "مشجرة نسب — السادة النعيم الرفاعية",
+      "period": "",
+      "description": "مشجرة نسب مصدّقة بتواقيع وأختام الشيوخ والسادة. حُجبت أسماء الشهود وأختامهم.",
+      "image": "assets/docs/gen-04-thumb.webp",
+      "full": "assets/docs/gen-04.webp",
+      "illustrative": false,
+      "featured": true
+    },
+    {
+      "id": "gen-05",
+      "type": "genealogy",
+      "title": "مشجرة نسب — السادة الأشراف الرفاعية",
+      "period": "",
+      "description": "مشجرة نسب مصدّقة بتواقيع وأختام الشيوخ والسادة. حُجبت أسماء الشهود وأختامهم.",
+      "image": "assets/docs/gen-05-thumb.webp",
+      "full": "assets/docs/gen-05.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "gen-06",
+      "type": "genealogy",
+      "title": "مشجرة نسب — قبيلة طيء، بغداد",
+      "period": "",
+      "description": "مشجرة نسب مصدّقة بتواقيع وأختام الشيوخ والسادة. حُجبت أسماء الشهود وأختامهم.",
+      "image": "assets/docs/gen-06-thumb.webp",
+      "full": "assets/docs/gen-06.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "gen-07",
+      "type": "genealogy",
+      "title": "مشجرة نسب — قبيلة بني كعب",
+      "period": "",
+      "description": "مشجرة نسب مصدّقة بتواقيع وأختام الشيوخ والسادة. حُجبت أسماء الشهود وأختامهم.",
+      "image": "assets/docs/gen-07-thumb.webp",
+      "full": "assets/docs/gen-07.webp",
+      "illustrative": false,
+      "featured": true
+    },
+    {
+      "id": "gen-08",
+      "type": "genealogy",
+      "title": "مشجرة نسب — سادة أشراف",
+      "period": "",
+      "description": "مشجرة نسب مصدّقة بتواقيع وأختام الشيوخ والسادة. حُجبت أسماء الشهود وأختامهم.",
+      "image": "assets/docs/gen-08-thumb.webp",
+      "full": "assets/docs/gen-08.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "gen-09",
+      "type": "genealogy",
+      "title": "مشجرة نسب — قبيلة بني تميم",
+      "period": "",
+      "description": "مشجرة نسب مصدّقة بتواقيع وأختام الشيوخ والسادة. حُجبت أسماء الشهود وأختامهم.",
+      "image": "assets/docs/gen-09-thumb.webp",
+      "full": "assets/docs/gen-09.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "id-01",
+      "type": "identity",
+      "title": "تذكرة عثمانية — الموصل",
+      "period": "",
+      "description": "تذكرة عثمانية (هوية) تتضمن بيانات الولادة والأوصاف ومحل القيد. حُجبت الأسماء.",
+      "image": "assets/docs/id-01-thumb.webp",
+      "full": "assets/docs/id-01.webp",
+      "illustrative": false,
+      "featured": true
+    },
+    {
+      "id": "id-02",
+      "type": "identity",
+      "title": "تذكرة عثمانية",
+      "period": "",
+      "description": "تذكرة عثمانية (هوية) تتضمن بيانات الولادة والأوصاف ومحل القيد. حُجبت الأسماء.",
+      "image": "assets/docs/id-02-thumb.webp",
+      "full": "assets/docs/id-02.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "id-03",
+      "type": "identity",
+      "title": "تذكرة عثمانية — بغداد",
+      "period": "",
+      "description": "تذكرة عثمانية (هوية) تتضمن بيانات الولادة والأوصاف ومحل القيد. حُجبت الأسماء.",
+      "image": "assets/docs/id-03-thumb.webp",
+      "full": "assets/docs/id-03.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "id-04",
+      "type": "identity",
+      "title": "تذكرة عثمانية — بغداد",
+      "period": "",
+      "description": "تذكرة عثمانية (هوية) تتضمن بيانات الولادة والأوصاف ومحل القيد. حُجبت الأسماء.",
+      "image": "assets/docs/id-04-thumb.webp",
+      "full": "assets/docs/id-04.webp",
+      "illustrative": false,
+      "featured": true
+    },
+    {
+      "id": "id-05",
+      "type": "identity",
+      "title": "تذكرة عثمانية",
+      "period": "",
+      "description": "تذكرة عثمانية (هوية) تتضمن بيانات الولادة والأوصاف ومحل القيد. حُجبت الأسماء.",
+      "image": "assets/docs/id-05-thumb.webp",
+      "full": "assets/docs/id-05.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "id-06",
+      "type": "identity",
+      "title": "تذكرة عثمانية — البصرة",
+      "period": "",
+      "description": "تذكرة عثمانية (هوية) تتضمن بيانات الولادة والأوصاف ومحل القيد. حُجبت الأسماء.",
+      "image": "assets/docs/id-06-thumb.webp",
+      "full": "assets/docs/id-06.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "id-07",
+      "type": "identity",
+      "title": "تذكرة عثمانية — بغداد",
+      "period": "",
+      "description": "تذكرة عثمانية (هوية) تتضمن بيانات الولادة والأوصاف ومحل القيد. حُجبت الأسماء.",
+      "image": "assets/docs/id-07-thumb.webp",
+      "full": "assets/docs/id-07.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "id-08",
+      "type": "identity",
+      "title": "تذكرة عثمانية",
+      "period": "",
+      "description": "تذكرة عثمانية (هوية) تتضمن بيانات الولادة والأوصاف ومحل القيد. حُجبت الأسماء.",
+      "image": "assets/docs/id-08-thumb.webp",
+      "full": "assets/docs/id-08.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "firman-01",
+      "type": "firman",
+      "title": "فرمان عثماني",
+      "period": "",
+      "description": "وثيقة رسمية من وثائق المشيخة والمراسلات العشائرية. حُجبت الأسماء والأختام الشخصية.",
+      "image": "assets/docs/firman-01-thumb.webp",
+      "full": "assets/docs/firman-01.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "firman-02",
+      "type": "firman",
+      "title": "أمر ولائي إلى شيوخ العشائر — بغداد",
+      "period": "",
+      "description": "وثيقة رسمية من وثائق المشيخة والمراسلات العشائرية. حُجبت الأسماء والأختام الشخصية.",
+      "image": "assets/docs/firman-02-thumb.webp",
+      "full": "assets/docs/firman-02.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "firman-03",
+      "type": "firman",
+      "title": "وثيقة صلح بين شيوخ العشائر",
+      "period": "",
+      "description": "وثيقة رسمية من وثائق المشيخة والمراسلات العشائرية. حُجبت الأسماء والأختام الشخصية.",
+      "image": "assets/docs/firman-03-thumb.webp",
+      "full": "assets/docs/firman-03.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "firman-04",
+      "type": "firman",
+      "title": "فرمان مشيخة قبيلة",
+      "period": "",
+      "description": "وثيقة رسمية من وثائق المشيخة والمراسلات العشائرية. حُجبت الأسماء والأختام الشخصية.",
+      "image": "assets/docs/firman-04-thumb.webp",
+      "full": "assets/docs/firman-04.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "firman-05",
+      "type": "firman",
+      "title": "أمر سلطاني بمنح لقب باشا",
+      "period": "",
+      "description": "وثيقة رسمية من وثائق المشيخة والمراسلات العشائرية. حُجبت الأسماء والأختام الشخصية.",
+      "image": "assets/docs/firman-05-thumb.webp",
+      "full": "assets/docs/firman-05.webp",
+      "illustrative": false,
+      "featured": true
+    },
+    {
+      "id": "firman-06",
+      "type": "firman",
+      "title": "وثيقة اتفاق بين مشايخ وسادة",
+      "period": "",
+      "description": "وثيقة رسمية من وثائق المشيخة والمراسلات العشائرية. حُجبت الأسماء والأختام الشخصية.",
+      "image": "assets/docs/firman-06-thumb.webp",
+      "full": "assets/docs/firman-06.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "firman-07",
+      "type": "firman",
+      "title": "أمر سلطاني",
+      "period": "",
+      "description": "وثيقة رسمية من وثائق المشيخة والمراسلات العشائرية. حُجبت الأسماء والأختام الشخصية.",
+      "image": "assets/docs/firman-07-thumb.webp",
+      "full": "assets/docs/firman-07.webp",
+      "illustrative": false,
+      "featured": false
+    },
+    {
+      "id": "firman-08",
+      "type": "firman",
+      "title": "فرمان مشيخة — قبيلة طائية",
+      "period": "",
+      "description": "وثيقة رسمية من وثائق المشيخة والمراسلات العشائرية. حُجبت الأسماء والأختام الشخصية.",
+      "image": "assets/docs/firman-08-thumb.webp",
+      "full": "assets/docs/firman-08.webp",
+      "illustrative": false,
+      "featured": true
+    }
+  ],
+  "reviewLinks": false
+}

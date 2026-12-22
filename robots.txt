@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /editor.html
+Disallow: /admin-preview.html
+
+Sitemap: https://desamalsiddiqi.com/sitemap.xml
